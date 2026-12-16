@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Read It or Lose It（稍后读／稍後讀）</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1d1b18; --muted: #6b665e; --line: #d9d4cb; --bg: #fbfaf7; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8e4dc; --muted: #9b958b; --line: #3a3732; --bg: #161513; } }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Noto Sans CJK SC", "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 48px 20px 80px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 40px; }
+  nav a { color: var(--muted); }
+  h1 { font-weight: 400; font-size: 28px; margin: 0 0 4px; }
+  h2 { font-weight: 500; font-size: 18px; margin: 36px 0 8px; }
+  h3 { font-weight: 500; font-size: 16px; margin: 20px 0 4px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 40px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 2px 0; }
+  code { font-size: 14px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a><a href="#zh-hans">简体中文</a><a href="#zh-hant">繁體中文</a><a href="./">Home</a><a href="privacy.html">Privacy</a></nav>
+
+<section id="en" lang="en">
+<h1>Help</h1>
+<p class="muted">Read It or Lose It (browser extension)</p>
+
+<h2>Getting started</h2>
+<ul>
+  <li><strong>Pin the icon.</strong> Click the puzzle piece in the top-right corner of the browser, then the pin next to Read It or Lose It.</li>
+  <li><strong>Save a page.</strong> On an article, click the icon, right-click and choose “Save to Read It or Lose It”, or press <code>Ctrl+Shift+S</code> (<code>⌘⇧S</code> on Mac). To save a link without opening it, right-click the link and choose “Save link to Read It or Lose It”.</li>
+  <li><strong>Open your shelf.</strong> Click the icon and open the shelf. It has three tabs: Shelf, Takeaways and Me.</li>
+</ul>
+
+<h2>The rules</h2>
+<ul>
+  <li>You start with 5 slots. When they’re full you can’t save more until you finish or give up something.</li>
+  <li>Every save has 14 days. Unread items move to the graveyard for good; giving up also sends an item there. Items in the graveyard can’t be restored.</li>
+  <li>To mark something as read, write a takeaway of at least 10 characters. All takeaways are collected under Takeaways.</li>
+  <li>Finishing earns XP (short 10, medium 25, long 50). Every 100 XP is a new level and one more slot, up to 12.</li>
+  <li>Finish at least one item a week (Monday to Sunday) to keep your weekly streak.</li>
+</ul>
+
+<h2>Reading</h2>
+<ul>
+  <li><strong>Reader view:</strong> the article text is saved when you add it. Open the item on your shelf to read it without clutter.</li>
+  <li><strong>On the original page:</strong> a small widget can show days left, remember where you stopped, and let you finish or give up on the page itself. It only appears on sites you allow; manage them under Me → Original page widget.</li>
+  <li><strong>PDFs:</strong> on the shelf, click “Add PDF” and choose a file from your computer (up to 200 MB). The PDF is stored in the browser.</li>
+</ul>
+
+<h2>Backups and moving to another computer</h2>
+<ul>
+  <li>Everything is stored only in this browser on this computer. <strong>Uninstalling the extension or clearing its data deletes your shelf.</strong></li>
+  <li>Export a backup now and then: Me → Data and backups → Export backup. Tick “Include PDFs and other files” if you want your PDFs too.</li>
+  <li>On a new computer or browser, install the extension and use Import backup. Importing replaces the current data there (AI keys are kept).</li>
+  <li>Extension updates from the store keep your data.</li>
+</ul>
+
+<h2>AI reading companion (optional)</h2>
+<ul>
+  <li>Go to Me → Reading companion, choose a provider (DeepSeek, Qwen, Kimi, OpenAI, or Custom for any OpenAI-compatible service) and paste your own API key.</li>
+  <li>While reading, click “Ask AI” to ask about the article or a selected passage.</li>
+  <li>Your key stays on this computer. Questions and the article text go straight from your browser to the provider you chose, which charges you directly. We never see them.</li>
+  <li>Scanned PDFs (images only) have no text for the AI to read.</li>
+</ul>
+
+<h2>Troubleshooting</h2>
+<h3>The icon does nothing on some pages</h3>
+<p>Browsers don’t let extensions run on their own pages (such as <code>chrome://</code> pages, the new tab page and the extension store). A site’s home page isn’t an article; open a specific article to save it.</p>
+<h3>The saved text looks messy or incomplete</h3>
+<p>Some sites are hard to extract. Read on the original page instead: the widget still tracks your progress.</p>
+<h3>The keyboard shortcut doesn’t work</h3>
+<p>Another extension may use the same keys. Open <code>chrome://extensions/shortcuts</code> (<code>edge://extensions/shortcuts</code> in Edge) and set a different one.</p>
+<h3>No daily reminder</h3>
+<p>Check that it’s on under Me → Reminders, and that your operating system allows notifications from the browser.</p>
+<h3>My items disappeared</h3>
+<p>If the browser cleared the extension’s database, the extension restores your shelf from an automatic local copy and tells you how many items it recovered. Article text and PDFs may need to be saved again from the original page. Otherwise, import your latest backup.</p>
+
+<h2>Contact</h2>
+<p>Go to Me → Feedback and click “Copy diagnostics”, then email it with a description of the problem to the developer address shown on the extension’s store page. Diagnostics contain no article titles, addresses or content.</p>
+</section>
+
+<section id="zh-hans" lang="zh-Hans">
+<h1>帮助</h1>
+<p class="muted">稍后读（浏览器扩展）</p>
+
+<h2>开始使用</h2>
+<ul>
+  <li><strong>固定图标：</strong>点击浏览器右上角的拼图图标，找到“稍后读”，点旁边的图钉。</li>
+  <li><strong>保存页面：</strong>在文章页点击图标、右键选“存到稍后读”，或按 <code>Ctrl+Shift+S</code>（Mac 是 <code>⌘⇧S</code>）。不想打开链接也能存：在链接上右键选“存链接到稍后读”。</li>
+  <li><strong>打开书架：</strong>点击图标后进入书架，里面有“书架”“收获”“我的”三个分页。</li>
+</ul>
+
+<h2>规则</h2>
+<ul>
+  <li>一开始有 5 个收藏位，满了就不能再存，得先读完或放弃一篇。</li>
+  <li>每篇寿命 14 天。到期没读就进墓地，主动放弃也进墓地；墓地里的文章不能复活。</li>
+  <li>标记读完要写至少 10 个字的一句话收获，所有收获集中在“收获”里。</li>
+  <li>读完得经验值（短篇 10、中篇 25、长篇 50），每 100 分升一级，多一个收藏位，最多 12 个。</li>
+  <li>每周（周一到周日）至少读完一篇，保持周连胜。</li>
+</ul>
+
+<h2>阅读</h2>
+<ul>
+  <li><strong>阅读页：</strong>存入时就把正文存下来，在书架上点开就能干净地读。</li>
+  <li><strong>在原网页读：</strong>页面角落的小工具显示剩几天、记住读到哪里，读完或放弃都能在原地完成。只在你允许的网站出现，可在“我的 → 原网页小工具”管理。</li>
+  <li><strong>PDF：</strong>在书架点“添加 PDF”，选电脑里的文件（上限 200 MB），文件保存在浏览器里。</li>
+</ul>
+
+<h2>备份与换电脑</h2>
+<ul>
+  <li>所有数据只保存在这台电脑的这个浏览器里。<strong>卸载扩展或清除扩展数据，书架就会清空。</strong></li>
+  <li>请不时导出备份：我的 → 数据与备份 → 导出备份。想连 PDF 一起备份，勾选“包含 PDF 等文件”。</li>
+  <li>换电脑或换浏览器时，先装好扩展，再用“导入备份”。导入会替换那里现有的数据（AI 密钥除外）。</li>
+  <li>从商店自动更新扩展，数据不会丢。</li>
+</ul>
+
+<h2>AI 伴读（可选）</h2>
+<ul>
+  <li>到“我的 → AI 伴读”，选择平台（DeepSeek、通义千问、Kimi、OpenAI，或用“自定义”接任何兼容 OpenAI 接口的服务），填入你自己的 API 密钥。</li>
+  <li>阅读时点“问 AI”，就能针对文章或选中的段落提问。</li>
+  <li>密钥只保存在这台电脑。问题和文章内容直接从你的浏览器发到你选的平台，费用由平台向你收取；我们看不到。</li>
+  <li>扫描版 PDF（只有图片）没有文字，AI 读不到。</li>
+</ul>
+
+<h2>常见问题</h2>
+<h3>有些页面点图标没反应</h3>
+<p>浏览器不允许扩展在它自己的页面上运行（例如 <code>chrome://</code> 开头的页面、新标签页、扩展商店）。网站首页也不是文章，打开具体的文章再存。</p>
+<h3>存下来的正文很乱或不完整</h3>
+<p>有些网站的正文不好提取，可以直接在原网页读，小工具一样会记录进度。</p>
+<h3>快捷键没反应</h3>
+<p>可能和其他扩展冲突了。打开 <code>chrome://extensions/shortcuts</code>（Edge 是 <code>edge://extensions/shortcuts</code>）换一个快捷键。</p>
+<h3>收不到每日提醒</h3>
+<p>确认“我的 → 提醒”已开启，并且系统允许浏览器发通知。</p>
+<h3>书架上的文章不见了</h3>
+<p>如果浏览器清空了扩展的数据库，扩展会从本机的自动备份找回书架，并告诉你找回了几篇；文章正文和 PDF 可能需要回原网页重新保存。其他情况请导入最近一次的备份。</p>
+
+<h2>联系我们</h2>
+<p>到“我的 → 反馈”点“复制诊断信息”，连同问题描述发到扩展商店页面上显示的开发者邮箱。诊断信息不包含任何文章标题、网址或内容。</p>
+</section>
+
+<section id="zh-hant" lang="zh-Hant">
+<h1>說明</h1>
+<p class="muted">稍後讀（瀏覽器擴充功能）</p>
+
+<h2>開始使用</h2>
+<ul>
+  <li><strong>釘選圖示：</strong>點瀏覽器右上角的拼圖圖示，找到「稍後讀」，按旁邊的圖釘。</li>
+  <li><strong>存下頁面：</strong>在文章頁按圖示、按右鍵選「存到稍後讀」，或按 <code>Ctrl+Shift+S</code>（Mac 是 <code>⌘⇧S</code>）。不想打開連結也能存：在連結上按右鍵選「存連結到稍後讀」。</li>
+  <li><strong>打開書架：</strong>按圖示後進入書架，裡面有「書架」「收穫」「我的」三個分頁。</li>
+</ul>
+
+<h2>規則</h2>
+<ul>
+  <li>一開始有 5 個收藏位，滿了就不能再存，得先讀完或放棄一篇。</li>
+  <li>每篇壽命 14 天。到期沒讀就進墓地，主動放棄也進墓地；墓地裡的文章不能復活。</li>
+  <li>標記讀完要寫至少 10 個字的一句話收穫，所有收穫集中在「收穫」裡。</li>
+  <li>讀完得經驗值（短篇 10、中篇 25、長篇 50），每 100 分升一級，多一個收藏位，最多 12 個。</li>
+  <li>每週（週一到週日）至少讀完一篇，保持週連勝。</li>
+</ul>
+
+<h2>閱讀</h2>
+<ul>
+  <li><strong>閱讀頁：</strong>存入時就把正文存下來，在書架上點開就能乾淨地讀。</li>
+  <li><strong>在原網頁讀：</strong>頁面角落的小工具顯示剩幾天、記住讀到哪裡，讀完或放棄都能在原地完成。只在你允許的網站出現，可在「我的 → 原網頁小工具」管理。</li>
+  <li><strong>PDF：</strong>在書架按「加入 PDF」，選電腦裡的檔案（上限 200 MB），檔案存在瀏覽器裡。</li>
+</ul>
+
+<h2>備份與換電腦</h2>
+<ul>
+  <li>所有資料只存在這台電腦的這個瀏覽器。<strong>解除安裝或清除擴充功能資料，書架就會清空。</strong></li>
+  <li>請不時匯出備份：我的 → 資料與備份 → 匯出備份。想連 PDF 一起備份，勾選「包含 PDF 等檔案」。</li>
+  <li>換電腦或換瀏覽器時，先裝好擴充功能，再用「匯入備份」。匯入會取代那裡現有的資料（AI 金鑰除外）。</li>
+  <li>從商店自動更新擴充功能，資料不會掉。</li>
+</ul>
+
+<h2>AI 伴讀（選用）</h2>
+<ul>
+  <li>到「我的 → AI 伴讀」，選擇平台（DeepSeek、通義千問、Kimi、OpenAI，或用「自訂」接任何相容 OpenAI 介面的服務），填入你自己的 API 金鑰。</li>
+  <li>閱讀時按「問 AI」，就能針對文章或選取的段落提問。</li>
+  <li>金鑰只存在這台電腦。問題和文章內容直接從你的瀏覽器送到你選的平台，費用由平台向你收取；我們看不到。</li>
+  <li>掃描版 PDF（只有圖片）沒有文字，AI 讀不到。</li>
+</ul>
+
+<h2>常見問題</h2>
+<h3>有些頁面按圖示沒反應</h3>
+<p>瀏覽器不允許擴充功能在它自己的頁面上執行（例如 <code>chrome://</code> 開頭的頁面、新分頁、擴充功能商店）。網站首頁也不是文章，打開具體的文章再存。</p>
+<h3>存下來的正文很亂或不完整</h3>
+<p>有些網站的正文不好擷取，可以直接在原網頁讀，小工具一樣會記錄進度。</p>
+<h3>快捷鍵沒反應</h3>
+<p>可能和其他擴充功能衝突。打開 <code>chrome://extensions/shortcuts</code>（Edge 是 <code>edge://extensions/shortcuts</code>）換一組快捷鍵。</p>
+<h3>收不到每日提醒</h3>
+<p>確認「我的 → 提醒」已開啟，並且系統允許瀏覽器發通知。</p>
+<h3>書架上的文章不見了</h3>
+<p>如果瀏覽器清空了擴充功能的資料庫，擴充功能會從本機的自動備份找回書架，並告訴你找回幾篇；文章正文和 PDF 可能要回原網頁重新存。其他情況請匯入最近一次的備份。</p>
+
+<h2>聯絡我們</h2>
+<p>到「我的 → 回饋」按「複製診斷資訊」，連同問題描述寄到擴充功能商店頁面上顯示的開發者信箱。診斷資訊不含任何文章標題、網址或內容。</p>
+</section>
+</main>
+</body>
+</html>
